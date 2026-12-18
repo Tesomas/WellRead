@@ -1,0 +1,9 @@
+dist/
+.angular/
+coverage/
+package-lock.json
+
+# Hand-written planning docs
+SPEC.md
+docs/
+tasks/

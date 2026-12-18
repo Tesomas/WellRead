@@ -12,13 +12,13 @@ Plan: [tasks/plan.md](plan.md) · Spec: [SPEC.md](../SPEC.md)
 **Description:** Install Node 24 via nvm and pin `.nvmrc`. Generate the Angular app in the repo root (standalone, routing, SCSS, strict) with the `wr` prefix. Add Angular Material with a custom theme, angular-eslint and Prettier (`singleQuote`, `printWidth: 100`). Confirm Vitest is the test runner. Add the npm scripts from the spec (`test`, `test:watch`, `lint`, `format`, `build` with `--base-href /WellRead/` and the 404.html copy). Add to `.gitignore`: `.env*`, `supabase/.temp/`.
 
 **Acceptance criteria:**
-- [ ] `nvm use` selects Node 24, and `ng version` shows the latest stable Angular
-- [ ] The app serves at :4200 with a Material toolbar reading "WellRead"
-- [ ] One component test using a Material test harness passes under Vitest
+- [x] `nvm use` selects Node 24, and `ng version` shows the latest stable Angular
+- [x] The app serves at :4200 with a Material toolbar reading "WellRead"
+- [x] One component test using a Material test harness passes under Vitest
 
 **Verification:**
-- [ ] `npm test && npm run lint && npm run build`, and `dist/.../browser/404.html` exists
-- [ ] Manual: `npm start` shows the toolbar
+- [x] `npm test && npm run lint && npm run build`, and `dist/.../browser/404.html` exists
+- [x] Manual: `npm start` shows the toolbar
 
 **Dependencies:** None
 **Files likely touched:** `.nvmrc`, `.gitignore`, `package.json`, `angular.json`, `src/app/app.ts`, `src/styles.scss` (plus generated scaffold files)

@@ -37,7 +37,7 @@ T12,T14 ── T17 e2e ── T18 full CI                                      �
 ## Task List
 
 ### Phase 1: Foundation (deployed, signed-in empty shell)
-- [ ] T1: Scaffold Angular app (Node 24, Material, lint, format, Vitest)
+- [x] T1: Scaffold Angular app (Node 24, Material, lint, format, Vitest)
 - [ ] T2: Supabase local stack and basic CI
 - [ ] T3: Supabase client and AuthService
 - [ ] T4: Login page, auth callback, guard and app shell
@@ -98,5 +98,5 @@ T12,T14 ── T17 e2e ── T18 full CI                                      �
 
 ## Open Questions
 
-- **Git workflow:** commit directly to `main`, or work on a feature branch per phase and open PRs? The first commit would include `SPEC.md`, `docs/` and `tasks/`.
+- **Git workflow:** resolved. Commit directly to `main`.
 - **Cloud project:** the URL and publishable key are recorded in T3. Redirect URLs must be configured as described in SPEC.md → Supabase Cloud Setup before T5.

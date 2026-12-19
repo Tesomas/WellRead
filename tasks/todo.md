@@ -28,12 +28,12 @@ Plan: [tasks/plan.md](plan.md) · Spec: [SPEC.md](../SPEC.md)
 **Description:** Add `supabase` as a dev dependency and run `npx supabase init`. Configure `config.toml` (site_url `http://localhost:4200`, redirect URLs, email confirmations on, magic link). Add `npm run test:db`. Add a placeholder pgTAP test so the pipeline runs. Add `.github/workflows/ci.yml` running lint, unit and build on PRs and on pushes to main.
 
 **Acceptance criteria:**
-- [ ] `npx supabase start` brings the stack up, with Mailpit reachable
-- [ ] `npm run test:db` runs and passes
+- [x] `npx supabase start` brings the stack up, with Mailpit reachable
+- [x] `npm run test:db` runs and passes
 - [ ] CI runs lint, unit and build
 
 **Verification:**
-- [ ] `npx supabase start && npm run test:db`
+- [x] `npx supabase start && npm run test:db`
 - [ ] CI green on the first push
 
 **Dependencies:** T1

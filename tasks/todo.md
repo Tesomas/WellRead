@@ -44,12 +44,12 @@ Plan: [tasks/plan.md](plan.md) · Spec: [SPEC.md](../SPEC.md)
 **Description:** Create the `SUPABASE` injection token and provider (`core/supabase.client.ts`), using the PKCE flow and session persisted in localStorage. Add `environment.ts` (local URL and anon key from `npx supabase status`) and `environment.prod.ts` (cloud: `supabaseUrl: 'https://lnftnwpcebpbnolsgank.supabase.co'`, `supabaseKey: 'sb_publishable_ohb1Sn5f8TBnLRQ770A12A_ltmrA1um'`), both committed, plus `fileReplacements` in `angular.json`. Write `AuthService` with signals `session()` and `user()`, plus `sendMagicLink(email)`, `exchangeCode(url)` and `signOut()`, with `emailRedirectTo` built from the document base URI.
 
 **Acceptance criteria:**
-- [ ] AuthService exposes the session as a signal that updates on `onAuthStateChange`
-- [ ] The redirect URL is `<base>/auth/callback` both locally and under `/WellRead/`
-- [ ] Unit tests cover these with a mocked Supabase client
+- [x] AuthService exposes the session as a signal that updates on `onAuthStateChange`
+- [x] The redirect URL is `<base>/auth/callback` both locally and under `/WellRead/`
+- [x] Unit tests cover these with a mocked Supabase client
 
 **Verification:**
-- [ ] `npm test`
+- [x] `npm test`
 
 **Dependencies:** T1, T2
 **Files likely touched:** `src/app/core/supabase.client.ts`, `src/app/core/auth.service.ts`, `src/app/core/auth.service.spec.ts`, `src/environments/environment.ts`, `src/environments/environment.prod.ts`, `angular.json`

@@ -1,7 +1,38 @@
-<mat-toolbar class="app-toolbar">
-  <span>WellRead</span>
-</mat-toolbar>
+<header>
+  <mat-toolbar class="app-toolbar">
+    <span class="app-title">WellRead</span>
+    @if (user(); as user) {
+      <span class="spacer"></span>
+      <span class="user-email">{{ user.email }}</span>
+      <button
+        mat-icon-button
+        type="button"
+        aria-label="Sign out"
+        title="Sign out"
+        (click)="signOut()"
+      >
+        <mat-icon>logout</mat-icon>
+      </button>
+    }
+  </mat-toolbar>
 
-<main class="app-content">
+  @if (user()) {
+    <nav mat-tab-nav-bar [tabPanel]="tabPanel" mat-stretch-tabs="true" aria-label="Main">
+      @for (link of navLinks; track link.path) {
+        <a
+          mat-tab-link
+          [routerLink]="link.path"
+          routerLinkActive
+          #rla="routerLinkActive"
+          [active]="rla.isActive"
+        >
+          {{ link.label }}
+        </a>
+      }
+    </nav>
+  }
+</header>
+
+<mat-tab-nav-panel #tabPanel class="app-content">
   <router-outlet />
-</main>
+</mat-tab-nav-panel>

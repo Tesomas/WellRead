@@ -59,13 +59,13 @@ Plan: [tasks/plan.md](plan.md) · Spec: [SPEC.md](../SPEC.md)
 **Description:** Build the login page: an email field, then a "check your email" state. Add the `/auth/callback` route, which exchanges the code and redirects to `/today`. Add `authGuard` to protect every route except login and callback. Build the shell: a Material toolbar with nav (Today, Books, History, Export) and sign out. Feature routes are placeholders for now.
 
 **Acceptance criteria:**
-- [ ] Signed out: any route redirects to `/login`
-- [ ] Clicking the Mailpit link lands on `/today` signed in, and a reload keeps the session
-- [ ] Sign out returns to `/login`
+- [x] Signed out: any route redirects to `/login`
+- [x] Clicking the Mailpit link lands on `/today` signed in, and a reload keeps the session
+- [x] Sign out returns to `/login`
 
 **Verification:**
-- [ ] `npm test` (guard and login component tests)
-- [ ] Manual: the full magic-link flow against the local stack via Mailpit
+- [x] `npm test` (guard and login component tests)
+- [x] Manual: the full magic-link flow against the local stack via Mailpit
 
 **Dependencies:** T3
 **Files likely touched:** `src/app/app.routes.ts`, `src/app/core/auth.guard.ts`, `src/app/features/login/login.component.ts`, `src/app/features/login/auth-callback.component.ts`, `src/app/app.ts`

@@ -40,7 +40,7 @@ T12,T14 ── T17 e2e ── T18 full CI                                      �
 - [x] T1: Scaffold Angular app (Node 24, Material, lint, format, Vitest)
 - [x] T2: Supabase local stack and basic CI
 - [x] T3: Supabase client and AuthService
-- [ ] T4: Login page, auth callback, guard and app shell
+- [x] T4: Login page, auth callback, guard and app shell
 - [ ] T5: Deploy to GitHub Pages against Supabase Cloud
 
 ### Checkpoint 1: Foundation

@@ -30,11 +30,11 @@ Plan: [tasks/plan.md](plan.md) · Spec: [SPEC.md](../SPEC.md)
 **Acceptance criteria:**
 - [x] `npx supabase start` brings the stack up, with Mailpit reachable
 - [x] `npm run test:db` runs and passes
-- [ ] CI runs lint, unit and build
+- [x] CI runs lint, unit and build
 
 **Verification:**
 - [x] `npx supabase start && npm run test:db`
-- [ ] CI green on the first push
+- [x] CI green on the first push
 
 **Dependencies:** T1
 **Files likely touched:** `package.json`, `supabase/config.toml`, `supabase/tests/00_smoke.test.sql`, `.github/workflows/ci.yml`
